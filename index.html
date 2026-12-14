@@ -92,25 +92,43 @@
   .chip{border:1px solid var(--line);background:#fff;border-radius:40px;padding:8px 16px;font-size:13px;font-weight:700;color:var(--text);cursor:pointer;transition:.15s}
   .chip:hover{border-color:var(--navy);color:var(--navy)}
   .chip.on{background:var(--navy);border-color:var(--navy);color:#fff}
-  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
-  .card{background:#fff;border-radius:6px;overflow:hidden;box-shadow:0 1px 2px rgba(0,0,0,.05);transition:.25s;display:flex;flex-direction:column}
-  .card:hover{box-shadow:0 16px 36px rgba(0,30,60,.14);transform:translateY(-3px)}
-  .card .ph{position:relative;aspect-ratio:4/3;background:linear-gradient(135deg,var(--navy),#3a5f86);overflow:hidden}
-  .card .ph img{width:100%;height:100%;object-fit:cover;transition:transform .8s}
-  .card:hover .ph img{transform:scale(1.05)}
-  .badge{position:absolute;top:14px;left:14px;font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:6px 10px;border-radius:3px;background:#fff;color:var(--navy)}
+  .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px 26px}
+  .card{display:flex;flex-direction:column;color:inherit}
+  .card .ph{position:relative;aspect-ratio:4/3;border-radius:8px;overflow:hidden;background:#dfe5ec}
+  .card .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .5s,transform 1s}
+  .card .ph img.alt{opacity:0}
+  .card:hover .ph img.alt.ok{opacity:1}
+  .card:hover .ph img{transform:scale(1.04)}
+  .badge{position:absolute;top:14px;left:14px;z-index:2;font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:6px 10px;border-radius:30px;background:#fff;color:var(--navy)}
   .badge.obra{background:var(--navy);color:#fff}
   .badge.pronto{background:var(--red);color:#fff}
-  .ref{position:absolute;bottom:12px;right:12px;font-size:11px;font-weight:700;color:#fff;background:rgba(0,0,0,.45);padding:4px 8px;border-radius:3px}
-  .card .body{padding:20px 22px 22px;display:flex;flex-direction:column;flex:1}
-  .card .loc{font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--red)}
-  .card h3{font-size:20px;font-weight:800;color:var(--black);margin:4px 0 14px;line-height:1.25}
-  .specs{display:flex;gap:16px;flex-wrap:wrap;font-size:13.5px;color:var(--muted);padding-bottom:16px;border-bottom:1px solid var(--line);margin-bottom:16px}
-  .specs span{display:inline-flex;align-items:center;gap:6px}
-  .specs svg{width:16px;height:16px;stroke:var(--navy)}
-  .card .foot{display:flex;justify-content:space-between;align-items:center;margin-top:auto}
-  .card .price{font-size:22px;font-weight:800;color:var(--navy)}
-  .card .more{font-size:13px;font-weight:800;color:var(--red)}
+  .ref{position:absolute;bottom:12px;right:12px;z-index:2;font-size:11px;font-weight:700;color:#fff;background:rgba(0,0,0,.45);padding:4px 8px;border-radius:3px}
+  .card .body{padding:18px 2px 0;display:flex;flex-direction:column;flex:1}
+  .card .loc,.feat .loc{font-size:12px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--red)}
+  .card h3{font-size:21px;font-weight:800;color:var(--black);margin:5px 0 6px;line-height:1.25;transition:color .2s}
+  .card:hover h3{color:var(--red)}
+  .card .specs{font-size:14px;color:var(--muted);margin-bottom:16px}
+  .card .foot,.feat .foot{display:flex;justify-content:space-between;align-items:center;gap:14px;margin-top:auto}
+  .card .foot{padding-top:14px;border-top:1px solid #d9dfe6}
+  .card .price{font-size:21px;font-weight:800;color:var(--navy);white-space:nowrap}
+  .go{flex:none;width:42px;height:42px;border-radius:50%;border:1px solid #cfd6de;display:grid;place-items:center;color:var(--navy);font-size:18px;transition:.25s}
+  .card:hover .go,.feat:hover .go{background:var(--red);border-color:var(--red);color:#fff}
+  .feat{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);background:#fff;border-radius:10px;overflow:hidden;box-shadow:0 20px 50px rgba(0,30,60,.10);color:inherit;margin-bottom:6px}
+  .feat .ph{position:relative;min-height:470px;overflow:hidden;background:#dfe5ec}
+  .feat .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.2s}
+  .feat:hover .ph img{transform:scale(1.03)}
+  .feat .body{padding:42px 40px;display:flex;flex-direction:column}
+  .feat .tl{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
+  .feat .tl span{font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;padding:6px 10px;border-radius:30px;background:var(--soft);color:var(--navy)}
+  .feat .tl span.r{background:var(--red);color:#fff}
+  .feat h3{font-size:clamp(26px,2.6vw,36px);font-weight:800;line-height:1.1;color:var(--black);margin:6px 0 14px;letter-spacing:-.02em}
+  .feat p{color:var(--muted);font-size:15.5px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;margin-bottom:24px}
+  .feat .nums{display:flex;flex-wrap:wrap;gap:14px 30px;padding:18px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-bottom:24px}
+  .feat .nums b{display:block;white-space:nowrap;font-size:24px;font-weight:800;color:var(--black);line-height:1.1}
+  .feat .nums span{font-size:12.5px;color:var(--muted)}
+  .feat .price small{display:block;font-size:11px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+  .feat .price b{font-size:30px;font-weight:800;color:var(--navy);white-space:nowrap}
+  .feat .go{width:54px;height:54px;font-size:22px}
   .empty{display:none;text-align:center;padding:60px 0;color:var(--muted)}
 
   /* ---------- Faixa contato ---------- */
@@ -246,6 +264,7 @@
   .view{display:none}.view.on{display:block}
 
   @media (max-width:980px){
+    .feat{grid-template-columns:1fr}.feat .ph{min-height:300px}.feat .body{padding:28px 24px}
     .im-body{grid-template-columns:1fr;gap:10px;padding-top:40px}
     .ask{position:static}
     .mbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:45;background:#fff;border-top:1px solid var(--line);padding:10px 18px;gap:12px;align-items:center;justify-content:space-between;box-shadow:0 -8px 24px rgba(0,0,0,.06)}
@@ -267,6 +286,9 @@
     .topbar .l{display:none}
   }
   @media (max-width:640px){
+    .search{transform:none;margin-bottom:30px}.hero .wrap{padding-bottom:0}.listing{padding-top:48px}
+    .search .go{width:100%;justify-self:stretch}.search .go .btn{flex:1;width:100%;padding:14px}
+    .feat .body{padding:24px 20px}.feat .price b{font-size:26px}
     .topbar .r a[href^="mailto"]{display:none}
     .im-price{text-align:left}.im-price .acts{justify-content:flex-start}
     .spec{grid-template-columns:1fr}
@@ -280,7 +302,6 @@
     .search{grid-template-columns:1fr}
     .search .f{border-right:0}
     .search .go{grid-column:auto}
-    .listing{padding-top:260px}
     .logo img{height:52px}
   }
 </style>
@@ -341,7 +362,7 @@
   <section class="listing" id="lista">
     <div class="wrap">
       <div class="list-head">
-        <div><h2>Imóveis à venda</h2><div class="count" id="count"></div></div>
+        <div><h2>Imóveis selecionados</h2><div class="count" id="count"></div></div>
         <div class="sort">Ordenar
           <select id="sort" onchange="applyFilters()">
             <option value="dest">Destaques</option><option value="asc">Menor valor</option><option value="desc">Maior valor</option>
@@ -443,28 +464,37 @@ const capa=p=>F(p,p.fotos[0],true);
 const brl=n=>n.toLocaleString("pt-BR",{style:"currency",currency:"BRL",maximumFractionDigits:0});
 const sitTxt=s=>s==="obra"?"Em construção":"Pronto para morar";
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-const ico={
-  q:'<svg viewBox="0 0 24 24" fill="none" stroke-width="1.7"><path d="M3 18v-6a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v6M3 14h18M6 10V6h12v4M3 18v2M21 18v2"/></svg>',
-  v:'<svg viewBox="0 0 24 24" fill="none" stroke-width="1.7"><path d="M5 16V11l2-5h10l2 5v5M3 16h18v3H3zM7 19v1M17 19v1M5 11h14"/></svg>',
-  a:'<svg viewBox="0 0 24 24" fill="none" stroke-width="1.7"><path d="M4 4h16v16H4zM4 9h5V4M15 20v-5h5"/></svg>'
-};
 const quartos=p=>p.q?`${p.q} ${p.q>1?"quartos":"quarto"}${p.suites?` (${p.suites} ${p.suites>1?"suítes":"suíte"})`:""}`:"";
 
+const specTxt=p=>[p.q&&`${p.q} ${p.q>1?"quartos":"quarto"}`,p.area,p.v&&`${p.v} vaga${p.v>1?"s":""}`].filter(Boolean).join(" · ");
 function card(p){
+  const alt=p.fotos[1]?`<img class="alt" data-src="${F(p,p.fotos[1])}" alt="">`:"";
   return `<a class="card" href="#imovel-${p.ref}">
-    <div class="ph"><img loading="lazy" src="${capa(p)}" alt="${esc(p.nome)}">
+    <div class="ph"><img loading="lazy" src="${capa(p)}" alt="${esc(p.nome)}">${alt}
       <span class="badge ${p.sit}">${sitTxt(p.sit)}</span><span class="ref">Ref. ${p.ref}</span></div>
     <div class="body">
       <div class="loc">${p.bairro} · ${p.cidade}</div>
-      <h3>${p.tipo==="Casa"?p.nome:"Apartamento · "+p.nome}</h3>
-      <div class="specs">
-        ${p.q?`<span>${ico.q}${p.q} quartos</span>`:""}
-        ${p.v?`<span>${ico.v}${p.v} vaga${p.v>1?"s":""}</span>`:""}
-        ${p.area?`<span>${ico.a}${p.area}</span>`:""}
-      </div>
-      <div class="foot"><span class="price">${brl(p.preco)}</span><span class="more">Ver imóvel →</span></div>
+      <h3>${esc(p.nome)}</h3>
+      <div class="specs">${p.tipo} · ${specTxt(p)}</div>
+      <div class="foot"><span class="price">${brl(p.preco)}</span><span class="go" aria-hidden="true">→</span></div>
     </div></a>`;
 }
+function featCard(p){
+  const lead=(p.descricao.find(b=>b.p&&b.p.length>90)||p.descricao.find(b=>b.p)||{}).p||"";
+  const nums=[p.q&&[p.q,p.q>1?"quartos":"quarto"],p.suites&&[p.suites,p.suites>1?"suítes":"suíte"],p.area&&[p.area,"área privativa"],p.v&&[p.v,p.v>1?"vagas":"vaga"]].filter(Boolean);
+  return `<a class="feat" href="#imovel-${p.ref}">
+    <div class="ph"><img src="${F(p,p.fotos[0])}" alt="${esc(p.nome)}"><span class="ref">Ref. ${p.ref}</span></div>
+    <div class="body">
+      <div class="tl"><span>Destaque</span><span>${sitTxt(p.sit)}</span>${p.exclusivo?'<span class="r">Exclusivo AM Dias</span>':""}</div>
+      <div class="loc">${p.bairro} · ${p.cidade}</div>
+      <h3>${esc(p.nome)}</h3>
+      <p>${esc(lead)}</p>
+      <div class="nums">${nums.map(([v,l])=>`<div><b>${esc(v)}</b><span>${l}</span></div>`).join("")}</div>
+      <div class="foot"><div class="price"><small>Valor de venda</small><b>${brl(p.preco)}</b></div><span class="go" aria-hidden="true">→</span></div>
+    </div></a>`;
+}
+/* troca para a 2ª foto ao passar o mouse (carrega só quando necessário) */
+document.addEventListener("mouseover",e=>{const c=e.target.closest&&e.target.closest(".card");if(!c)return;const a=c.querySelector("img.alt[data-src]");if(!a)return;a.onload=()=>a.classList.add("ok");a.src=a.dataset.src;a.removeAttribute("data-src")});
 
 /* ---------- Busca e filtros ---------- */
 let chip="";
@@ -477,8 +507,10 @@ function applyFilters(){
   if(chip==="exclusivo") r=r.filter(p=>p.exclusivo);
   if(sort.value==="asc") r=[...r].sort((a,b)=>a.preco-b.preco);
   if(sort.value==="desc") r=[...r].sort((a,b)=>b.preco-a.preco);
-  grid.innerHTML=r.map(card).join("");
-  count.textContent=r.length+(r.length===1?" imóvel":" imóveis");
+  const semFiltro=!loc&&!sit&&!q&&!sP.value&&!chip&&sort.value==="dest";
+  grid.innerHTML=semFiltro&&r.length>1?featCard(r[0])+r.slice(1).map(card).join(""):r.map(card).join("");
+  const todosEx=r.length&&r.every(p=>p.exclusivo);
+  count.textContent=r.length+(r.length===1?" imóvel":" imóveis")+(todosEx?(r.length===1?" exclusivo":" exclusivos"):"");
   empty.style.display=r.length?"none":"block";
 }
 function resetFilters(){[sLoc,sSit,sQ,sP].forEach(s=>s.value="");chip="";document.querySelectorAll(".chip").forEach(c=>c.classList.toggle("on",c.dataset.c===""));applyFilters()}
