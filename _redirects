@@ -27,10 +27,10 @@
 /contato/*  /#contato  301
 /fale-conosco/*  /#contato  301
 
-# Qualquer outro endereço antigo (buscas, listas, notícias etc.) volta para a página inicial
+# Outros endereços antigos voltam para a página inicial.
+# Qualquer endereço que não existir mostra o 404.html, que também leva para o início.
 /imovel/*  /  301
 /imoveis/*  /  301
 /busca/*  /  301
 /noticias/*  /  301
 /venda/*  /  301
-/*  /  301
