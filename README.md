@@ -21,3 +21,7 @@ Cada imóvel abre em `#imovel-XX`, por exemplo `https://seusite/#imovel-9`.
 
 - Comando de build: (vazio)
 - Diretório de publicação: raiz do repositório
+
+## Redirecionamentos
+
+O arquivo `_redirects` leva os endereços do site antigo (como `/imovel/...-ref-9/` e `/sobre/`) para as páginas equivalentes do site novo. Ao tirar um imóvel do site, troque o destino dele nesse arquivo para `/`.

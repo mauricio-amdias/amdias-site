@@ -1,0 +1,36 @@
+# Redirecionamentos dos endereços do site antigo (Castel Digital) para o site novo.
+# Formato: endereço antigo -> endereço novo -> código (301 = mudança permanente).
+
+# Imóveis ativos: levam direto para a página do imóvel
+/imovel/apartamento-no-edificio-di-maria-itapema-morretes-2-quartos-2-garagens-venda-ref-3/  /#imovel-3  301
+/imovel/apartamento-no-edificio-alexandrita-itapema-morretes-2-quartos-1-garagem-venda-ref-4/  /#imovel-4  301
+/imovel/apartamento-no-edificio-copenhague-itapema-meia-praia-2-quartos-2-garagens-venda-ref-7/  /#imovel-7  301
+/imovel/sobrado-itapema-morretes-4-quartos-2-garagens-venda-ref-9/  /#imovel-9  301
+/imovel/apartamento-no-edificio-la-rocca-itapema-centro-4-quartos-venda-ref-13/  /#imovel-13  301
+/imovel/apartamento-no-edificio-ilha-de-maiorca-itapema-morretes-2-quartos-1-garagem-venda-ref-16/  /#imovel-16  301
+/imovel/apartamento-no-edificio-monreale-itapema-meia-praia-3-quartos-2-garagens-venda-ref-17/  /#imovel-17  301
+
+# Imóveis que saíram do site: levam para a lista de imóveis
+/imovel/apartamento-no-edificio-sol-nascente-itapema-centro-3-quartos-2-garagens-venda-ref-12/  /  301
+/imovel/apartamento-no-edificio-yeshua-itapema-meia-praia-3-quartos-2-garagens-venda-ref-18/  /  301
+/imovel/apartamento-no-edificio-yeshua-itapema-meia-praia-3-quartos-2-garagens-venda-ref-19/  /  301
+/imovel/apartamento-no-edificio-yeshua-itapema-meia-praia-4-quartos-3-garagens-venda-ref-20/  /  301
+/imovel/apartamento-no-edificio-yeshua-itapema-meia-praia-2-quartos-2-garagens-venda-ref-21/  /  301
+/imovel/apartamento-no-edificio-heritage-porto-belo-pereque-2-quartos-2-garagens-venda-ref-22/  /  301
+/imovel/apartamento-no-edificio-sol-nascente-itapema-morretes-2-quartos-1-garagem-venda-ref-23/  /  301
+/imovel/apartamento-no-edificio-ilha-dos-acores-porto-belo-pereque-3-quartos-2-garagens-venda-ref-24/  /  301
+
+# Páginas institucionais
+/sobre  /#sobre  301
+/sobre/*  /#sobre  301
+/contato  /#contato  301
+/contato/*  /#contato  301
+/fale-conosco/*  /#contato  301
+
+# Qualquer outro endereço antigo (buscas, listas, notícias etc.) volta para a página inicial
+/imovel/*  /  301
+/imoveis/*  /  301
+/busca/*  /  301
+/noticias/*  /  301
+/venda/*  /  301
+/*  /  301
