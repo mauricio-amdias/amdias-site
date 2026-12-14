@@ -187,13 +187,6 @@
   .fold.open{max-height:none}.fold.open:after{display:none}
   .lnk{background:none;border:0;font:inherit;font-weight:800;color:var(--red);cursor:pointer;padding:10px 0;font-size:14.5px}
 
-  .seg{display:inline-flex;background:var(--soft);border-radius:40px;padding:4px;margin-bottom:22px;flex-wrap:wrap}
-  .seg button{border:0;background:none;padding:10px 18px;border-radius:40px;font:inherit;font-weight:700;font-size:14px;color:var(--muted);cursor:pointer}
-  .seg button.on{background:var(--navy);color:#fff}
-  .seg button span{opacity:.6;margin-left:4px;font-weight:600}
-  .tags{display:flex;flex-wrap:wrap;gap:8px}
-  .tags[hidden]{display:none}
-  .tags span{border:1px solid var(--line);border-radius:40px;padding:9px 15px;font-size:14.5px;background:#fff;color:var(--text)}
 
   .spec{display:grid;grid-template-columns:1fr 1fr;gap:0 40px;margin:0}
   .spec div{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:13px 0;border-bottom:1px dashed #cfd6de;font-size:15px}
@@ -207,6 +200,7 @@
   .pl-tabs button.on{border-color:var(--navy);box-shadow:0 0 0 2px var(--navy)}
   .pl-tabs img{width:100%;height:100%;object-fit:contain}
 
+  .bairro-txt{font-size:16.5px;margin-bottom:20px;max-width:70ch}
   .loc-band{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;background:var(--soft);border-radius:8px;padding:24px 26px}
   .loc-band b{display:block;font-size:19px;color:var(--black)}
   .loc-band span{font-size:14px;color:var(--muted)}
@@ -527,7 +521,6 @@ function landing(p){
   const longo=resto.length>4;
   const ficha=[["Referência",p.ref],["Tipo",p.tipo],["Situação",sitTxt(p.sit)],["Dormitórios",quartos(p)],["Banheiros",p.banh],["Vagas",p.v],
     ["Área privativa",p.area],["Área total",p.areaTotal!==p.area?p.areaTotal:null],["Área do terreno",p.terreno],["Padrão",p.padrao],["Bairro",`${p.bairro}, ${p.cidade}`]].filter(x=>x[1]);
-  const abas=[["No imóvel",p.carImovel],["No empreendimento",p.carEmp]].filter(x=>x[1].length);
   return `
   <section class="wrap im-head">
     <div class="im-crumb"><a href="#inicio">← Imóveis</a> / ${p.bairro} / Ref. ${p.ref}</div>
@@ -565,12 +558,6 @@ function landing(p){
         ${longo?`<button class="lnk" onclick="fold.classList.add('open');this.remove()">Ler descrição completa ↓</button>`:""}
       </section>
 
-      ${abas.length?`<section class="im-sec">
-        <h2>Características</h2>
-        <div class="seg" role="tablist">${abas.map(([t,l],i)=>`<button class="${i?"":"on"}" onclick="setTab(${i},this)">${t}<span>${l.length}</span></button>`).join("")}</div>
-        ${abas.map(([t,l],i)=>`<div class="tags" data-tab="${i}" ${i?'hidden':""}>${l.map(x=>`<span>${esc(x)}</span>`).join("")}</div>`).join("")}
-      </section>`:""}
-
       ${p.plantas.length?`<section class="im-sec">
         <h2>Plantas</h2>
         <button class="pl-main" onclick="openLB(CUR_P,PL)"><img id="plImg" src="${F(p,p.plantas[0])}" alt="Planta 1"></button>
@@ -584,7 +571,8 @@ function landing(p){
       </section>
 
       <section class="im-sec">
-        <h2>Localização</h2>
+        <h2>O bairro: ${p.bairro}</h2>
+        ${BAIRROS[p.bairro]?`<p class="bairro-txt">${esc(BAIRROS[p.bairro])}</p>`:""}
         <div class="loc-band"><div><b>${p.bairro}, ${p.cidade} · SC</b></div>
           <a class="btn line" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(p.bairro+", "+p.cidade+" - SC")}" target="_blank" rel="noopener">Ver no mapa</a></div>
       </section>
@@ -615,7 +603,6 @@ let CUR=[],CUR_P=[],PL=0;
 function carIdx(){const t=document.getElementById("carTrack");if(!t)return 0;const c=t.scrollLeft+t.clientWidth/2;let best=0,d=1e9;[...t.children].forEach((b,i)=>{const m=b.offsetLeft+b.offsetWidth/2;if(Math.abs(m-c)<d){d=Math.abs(m-c);best=i}});return best}
 function carGo(dir){const t=document.getElementById("carTrack");const n=t.children.length;const i=Math.max(0,Math.min(n-1,carIdx()+dir));const b=t.children[i];t.scrollTo({left:b.offsetLeft-(t.clientWidth-b.offsetWidth)/2})}
 function carBind(){const t=document.getElementById("carTrack");if(!t)return;t.addEventListener("scroll",()=>{carCt.textContent=`${carIdx()+1} / ${t.children.length}`},{passive:true})}
-function setTab(i,btn){btn.parentElement.querySelectorAll("button").forEach(b=>b.classList.toggle("on",b===btn));document.querySelectorAll("[data-tab]").forEach(d=>d.hidden=+d.dataset.tab!==i)}
 function plTab(i,btn){PL=i;plImg.src=CUR_P[i];btn.parentElement.querySelectorAll("button").forEach(b=>b.classList.toggle("on",b===btn))}
 addEventListener("keydown",e=>{if(e.key==="Escape"&&!lb.classList.contains("on")){const a=document.getElementById("allp");if(a)a.classList.remove("on")}});
 

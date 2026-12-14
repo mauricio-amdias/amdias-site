@@ -77,40 +77,6 @@ const IMOVEIS = [
     "p": "Se você busca um imóvel excepcional que harmonize modernidade e tranquilidade, esta residência é o seu próximo lar. Entre em contato e venha conhecer um refúgio de alto padrão em Itapema!"
    }
   ],
-  "carImovel": [
-   "Aquecimento de Água",
-   "Ar Condicionado",
-   "Churrasqueira",
-   "Despensa",
-   "Lareira",
-   "Internet / WiFi",
-   "Piso Porcelanato",
-   "TV a Cabo",
-   "Infra para Ar Split",
-   "Vista Livre",
-   "Vista Mar",
-   "Decorado",
-   "Acabamento em Gesso",
-   "Móveis Planejados",
-   "Vista Panorâmica",
-   "Área de Serviço",
-   "Living",
-   "Sacada / Varanda",
-   "Sala de Estar",
-   "Sala de Jantar",
-   "Cozinha Americana",
-   "Espaço Gourmet",
-   "Jardim",
-   "Closet",
-   "Lavabo",
-   "Banheiro de Serviço",
-   "Banheiro Social",
-   "Sala de TV",
-   "Sala de Estar Íntimo",
-   "Suíte Master",
-   "Suíte Standard"
-  ],
-  "carEmp": [],
   "fotos": [
    "01",
    "02",
@@ -235,57 +201,6 @@ const IMOVEIS = [
    {
     "p": "O Edifício La Rocca é mais do que um endereço, é o seu próximo lar. Um espaço que une conforto, sofisticação e a localização privilegiada que você merece. Não perca essa oportunidade única de morar ou investir no melhor de Itapema!"
    }
-  ],
-  "carImovel": [
-   "Aquecimento de Água",
-   "Churrasqueira",
-   "Piso Laminado",
-   "Internet / WiFi",
-   "Piso Porcelanato",
-   "TV a Cabo",
-   "Infra para Ar Split",
-   "Andar Alto",
-   "Vista Livre",
-   "Acabamento em Gesso",
-   "Fechadura Eletrônica",
-   "Área de Serviço",
-   "Living",
-   "Sacada com Churrasqueira",
-   "Sala de Estar",
-   "Sala de Jantar",
-   "Cozinha",
-   "Hidromassagem",
-   "Closet",
-   "Lavabo",
-   "Suíte Master",
-   "Suíte Standard"
-  ],
-  "carEmp": [
-   "Sauna",
-   "Gerador",
-   "Sala de Jogos",
-   "Salão de Festas",
-   "Piscina",
-   "Spa",
-   "Espaço Gourmet",
-   "Espaço Fitness",
-   "Portaria 24h",
-   "Medidores Individuais",
-   "Portão Eletrônico",
-   "Playground",
-   "Brinquedoteca",
-   "Quiosque Externo",
-   "Automação Predial",
-   "Piscina Infantil",
-   "Bicicletário",
-   "Câmeras de Segurança",
-   "Gás Central",
-   "Elevador",
-   "Box de Praia",
-   "Hall Decorado e Mobiliado",
-   "Heliponto",
-   "Acessibilidade para PNE",
-   "Hidromassagem"
   ],
   "fotos": [
    "01",
@@ -421,40 +336,6 @@ const IMOVEIS = [
     "p": "O Monreale Residence é a escolha perfeita para quem valoriza elegância, conforto e exclusividade. Venha viver momentos únicos em um dos melhores empreendimentos de Itapema. Agende uma visita e descubra seu novo lar!"
    }
   ],
-  "carImovel": [
-   "Aquecimento de Água",
-   "Churrasqueira",
-   "Internet / WiFi",
-   "Piso Porcelanato",
-   "Infra para Ar Split",
-   "Andar Alto",
-   "Vista Livre",
-   "Acabamento em Gesso",
-   "Vista Panorâmica",
-   "Área de Serviço",
-   "Living",
-   "Sacada com Churrasqueira",
-   "Cozinha",
-   "Lavabo",
-   "Suíte Standard"
-  ],
-  "carEmp": [
-   "Sala de Jogos",
-   "Salão de Festas",
-   "Piscina",
-   "Espaço Gourmet",
-   "Espaço Fitness",
-   "Medidores Individuais",
-   "Portão Eletrônico",
-   "Playground",
-   "Brinquedoteca",
-   "Piscina Infantil",
-   "Gás Central",
-   "Elevador",
-   "Entrada para Banhistas",
-   "Box de Praia",
-   "Hall Decorado e Mobiliado"
-  ],
   "fotos": [
    "01",
    "02",
@@ -507,38 +388,6 @@ const IMOVEIS = [
    {
     "p": "O Alexandrita Residence é a oportunidade perfeita para quem busca viver em grande estilo em uma das cidades mais encantadoras do litoral catarinense. Não perca a chance de morar ou investir em um imóvel que oferece conforto, qualidade e uma localização privilegiada!"
    }
-  ],
-  "carImovel": [
-   "Aquecimento de Água",
-   "Churrasqueira",
-   "Internet / WiFi",
-   "Piso Porcelanato",
-   "Infra para Ar Split",
-   "Acabamento em Gesso",
-   "Área de Serviço",
-   "Sacada com Churrasqueira",
-   "Sala",
-   "Cozinha",
-   "Lavabo",
-   "Suíte Standard"
-  ],
-  "carEmp": [
-   "Sala de Jogos",
-   "Salão de Festas",
-   "Piscina",
-   "Quadra Esportiva",
-   "Espaço Gourmet",
-   "Espaço Fitness",
-   "Medidores Individuais",
-   "Playground",
-   "Brinquedoteca",
-   "Piscina Infantil",
-   "Câmeras de Segurança",
-   "Gás Central",
-   "Elevador",
-   "Entrada para Banhistas",
-   "Box de Praia",
-   "Hall Decorado e Mobiliado"
   ],
   "fotos": [
    "01",
@@ -606,39 +455,6 @@ const IMOVEIS = [
     "p": "Qualidade de vida e sofisticação esperam por você! Venha conhecer e garantir o seu espaço neste empreendimento único em Meia Praia, Itapema."
    }
   ],
-  "carImovel": [
-   "Aquecimento de Água",
-   "Churrasqueira",
-   "Internet / WiFi",
-   "Piso Porcelanato",
-   "Infra para Ar Split",
-   "Andar Alto",
-   "Vista Livre",
-   "Acabamento em Gesso",
-   "Vista Panorâmica",
-   "Área de Serviço",
-   "Living",
-   "Sacada com Churrasqueira",
-   "Sala",
-   "Cozinha",
-   "Suíte Standard"
-  ],
-  "carEmp": [
-   "Sala de Jogos",
-   "Salão de Festas",
-   "Piscina",
-   "Espaço Gourmet",
-   "Espaço Fitness",
-   "Medidores Individuais",
-   "Playground",
-   "Brinquedoteca",
-   "Piscina Infantil",
-   "Gás Central",
-   "Elevador",
-   "Entrada para Banhistas",
-   "Box de Praia",
-   "Hall Decorado e Mobiliado"
-  ],
   "fotos": [
    "01",
    "02",
@@ -691,37 +507,6 @@ const IMOVEIS = [
    {
     "p": "Além disso, o imóvel oferece toda a praticidade com medidores individuais de água, luz e gás, proporcionando economia e controle total dos seus consumos. Este apartamento está pronto para morar, esperando apenas você para transformá-lo no lar dos seus sonhos. Venha viver com qualidade, segurança e conforto em Itapema!"
    }
-  ],
-  "carImovel": [
-   "Área de Serviço",
-   "Living",
-   "Sacada com Churrasqueira",
-   "Sacada Técnica",
-   "Banheiro Social",
-   "Suíte Standard",
-   "Churrasqueira",
-   "Internet / WiFi",
-   "Piso Porcelanato",
-   "Infra para Ar Split",
-   "Andar Alto",
-   "Vista Livre",
-   "Acabamento em Gesso",
-   "Vista Panorâmica"
-  ],
-  "carEmp": [
-   "Sala de Jogos",
-   "Salão de Festas",
-   "Piscina",
-   "Espaço Gourmet",
-   "Espaço Fitness",
-   "Medidores Individuais",
-   "Playground",
-   "Brinquedoteca",
-   "Piscina Infantil",
-   "Gás Central",
-   "Elevador",
-   "Box de Praia",
-   "Hall Decorado e Mobiliado"
   ],
   "fotos": [
    "01",
@@ -856,34 +641,6 @@ const IMOVEIS = [
     "p": "O Residencial Ilha de Maiorca é a escolha ideal para quem busca um lar que combina conforto, modernidade e uma localização privilegiada. Venha conhecer e se encantar com este projeto que redefine o conceito de bem-viver em Itapema."
    }
   ],
-  "carImovel": [
-   "Área de Serviço",
-   "Living",
-   "Sacada com Churrasqueira",
-   "Sala",
-   "Cozinha",
-   "Suíte Standard",
-   "Demi-Suíte",
-   "Churrasqueira",
-   "Internet / WiFi",
-   "Piso Porcelanato",
-   "Infra para Ar Split",
-   "Acabamento em Gesso"
-  ],
-  "carEmp": [
-   "Sala de Jogos",
-   "Salão de Festas",
-   "Piscina",
-   "Medidores Individuais",
-   "Playground",
-   "Brinquedoteca",
-   "Piscina Infantil",
-   "Gás Central",
-   "Elevador",
-   "Pet Place",
-   "Box de Praia",
-   "Hall Decorado e Mobiliado"
-  ],
   "fotos": [
    "01",
    "02",
@@ -902,3 +659,10 @@ const IMOVEIS = [
   "plantas": []
  }
 ];
+
+/* Descrição de cada bairro, exibida na página do imóvel. Para um bairro novo, acrescente aqui. */
+const BAIRROS = {
+ "Meia Praia": "A Meia Praia é o bairro mais procurado de Itapema. São cerca de 4 km de orla com calçadão e ciclovia, e a uma quadra do mar está a Avenida Nereu Ramos, que reúne lojas, restaurantes, cafés e o Shopping Russi & Russi. É o lugar para quem quer viver a praia o ano inteiro, com tudo por perto.",
+ "Morretes": "O Morretes é o maior e mais populoso bairro de Itapema, com perfil residencial e familiar. Fica entre o Centro e a Meia Praia, com acesso rápido à BR-101, e tem supermercados, farmácias, padarias e serviços para o dia a dia. A praia fica a poucos minutos, unindo tranquilidade e praticidade.",
+ "Centro": "O Centro é o coração de Itapema, entre a Meia Praia e o Canto da Praia. A Praia Central tem cerca de 2 km, com Avenida Beira-Mar, calçadão, decks e mar calmo, e o comércio se concentra na Beira-Mar e na Avenida Nereu Ramos. É um bairro consolidado, onde quase tudo se resolve a pé."
+};
