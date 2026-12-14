@@ -483,7 +483,7 @@ const IMOVEIS = [
   "cidade": "Itapema",
   "bairro": "Morretes",
   "sit": "pronto",
-  "preco": 780000,
+  "preco": 850000,
   "q": 2,
   "suites": 1,
   "v": 2,
