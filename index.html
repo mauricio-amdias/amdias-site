@@ -497,6 +497,8 @@ function featCard(p){
 document.addEventListener("mouseover",e=>{const c=e.target.closest&&e.target.closest(".card");if(!c)return;const a=c.querySelector("img.alt[data-src]");if(!a)return;a.onload=()=>a.classList.add("ok");a.src=a.dataset.src;a.removeAttribute("data-src")});
 
 /* ---------- Busca e filtros ---------- */
+/* Imóvel em destaque: sorteado a cada visita à página */
+const DESTAQUE=IMOVEIS.length?IMOVEIS[Math.floor(Math.random()*IMOVEIS.length)].ref:null;
 let chip="";
 function applyFilters(){
   const loc=sLoc.value, sit=sSit.value, q=+sQ.value||0, [pmin,pmax]=(sP.value||"0-1e12").split("-").map(Number);
@@ -508,7 +510,8 @@ function applyFilters(){
   if(sort.value==="asc") r=[...r].sort((a,b)=>a.preco-b.preco);
   if(sort.value==="desc") r=[...r].sort((a,b)=>b.preco-a.preco);
   const semFiltro=!loc&&!sit&&!q&&!sP.value&&!chip&&sort.value==="dest";
-  grid.innerHTML=semFiltro&&r.length>1?featCard(r[0])+r.slice(1).map(card).join(""):r.map(card).join("");
+  const dest=semFiltro&&r.length>1?(r.find(p=>p.ref===DESTAQUE)||r[0]):null;
+  grid.innerHTML=dest?featCard(dest)+r.filter(p=>p!==dest).map(card).join(""):r.map(card).join("");
   const todosEx=r.length&&r.every(p=>p.exclusivo);
   count.textContent=r.length+(r.length===1?" imóvel":" imóveis")+(todosEx?(r.length===1?" exclusivo":" exclusivos"):"");
   empty.style.display=r.length?"none":"block";
