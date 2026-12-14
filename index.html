@@ -277,13 +277,13 @@
       <p>Uma seleção de imóveis que conhecemos de perto, com atendimento direto dos corretores.</p>
       <form class="search" id="search" onsubmit="event.preventDefault();applyFilters();document.getElementById('lista').scrollIntoView({behavior:'smooth'})">
         <div class="f"><label for="sLoc">Localização</label>
-          <select id="sLoc"><option value="">Todas</option><option>Meia Praia</option><option>Morretes</option><option>Centro</option><option>Balneário Perequê</option></select></div>
+          <select id="sLoc"><option value="">Todas</option><option>Meia Praia</option><option>Morretes</option><option>Centro</option></select></div>
         <div class="f"><label for="sSit">Situação</label>
           <select id="sSit"><option value="">Todas</option><option value="pronto">Pronto para morar</option><option value="obra">Em construção</option></select></div>
         <div class="f"><label for="sQ">Quartos</label>
           <select id="sQ"><option value="">Qualquer</option><option value="2">2+</option><option value="3">3+</option><option value="4">4+</option></select></div>
         <div class="f"><label for="sP">Valor</label>
-          <select id="sP"><option value="">Qualquer</option><option value="0-1000000">Até R$ 1 mi</option><option value="1000000-2000000">R$ 1 a 2 mi</option><option value="2000000-3000000">R$ 2 a 3 mi</option><option value="3000000-99999999">Acima de R$ 3 mi</option></select></div>
+          <select id="sP"><option value="">Qualquer</option><option value="0-1000000">Até R$ 1 mi</option><option value="1000000-2000000">R$ 1 a 2 mi</option><option value="2000000-99999999">Acima de R$ 2 mi</option></select></div>
         <div class="go"><button class="btn red" type="submit">Buscar</button></div>
       </form>
     </div>
@@ -301,11 +301,7 @@
       </div>
       <div class="chips" id="chips">
         <button class="chip on" data-c="">Todos</button>
-        <button class="chip" data-c="Itapema">Itapema</button>
-        <button class="chip" data-c="Porto Belo">Porto Belo</button>
-        <button class="chip" data-c="quadra">Quadra do mar</button>
         <button class="chip" data-c="casa">Casas</button>
-        <button class="chip" data-c="exclusivo">Exclusivos</button>
       </div>
       <div class="grid" id="grid"></div>
       <div class="empty" id="empty">Nenhum imóvel encontrado com esses filtros. <a href="#" onclick="resetFilters();return false" style="color:var(--red);font-weight:700">Limpar filtros</a></div>
